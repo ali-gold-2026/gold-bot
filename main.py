@@ -92,4 +92,6 @@ msg = (
 if sl:
     msg += f"\nوقف الخسارة: {sl:,.2f}\nالهدف: {tp:,.2f}"
 
-print(send_message(msg))
+if sl:
+    print(send_message(msg))
+    
